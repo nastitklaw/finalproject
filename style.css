@@ -13,9 +13,11 @@
 --accent-orange: #ff993a;
 --accent-red: #ff463a;
 }
+
 * {
 	box-sizing: 
 }
+
 ul,ol {
 	list-style: none;
 }
@@ -51,6 +53,7 @@ body {
 	justify-content: space-between;
 	align-items: center;
 }
+
 .header__title {
 	margin-left: 37px;
 	color: var(--accent-orange);
@@ -72,6 +75,7 @@ align-items: center;
 	background-color: var(--secondary-bg);
 	justify-content: space-between;
 }
+
 .hero__words {
 	font-size: 16px;
 	color:var(--accent-orange);
@@ -79,6 +83,7 @@ align-items: center;
 .hero__title {
 	font-size: 48px;
 	color: #FF463A;
+
 }
 .hero__btn {
 	background-color: var(--accent-red);
@@ -87,7 +92,15 @@ align-items: center;
 	border-radius: 5px;
 }
 
+.popular {
+	padding: 60px 0;
+	
+}
+
 .popular__container {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
 
 }
 .popular__title {
@@ -98,19 +111,20 @@ align-items: center;
 .popular__card {
 	background-color: var(--muted-bg);
 	display: flex;
-	padding: 40px;
+	padding: 20px;
 	margin-bottom: 40px;
-	max-width: 40%;
+	max-width: 50%;
 	margin-inline: auto;
 }
-.popular__btn {
-	background-color: var(--muted-bg);
+.popular__btn{
+	background-color: var(--primary-bg);
 	padding: 15px 30px;
 	border-radius: 5px;
 }
 
 .flavors {
 	background-color: var(--secondary-bg);
+	padding: 10px 0;
 }
 .flavors__title-wrap {
 	text-align: center;
@@ -122,7 +136,50 @@ align-items: center;
 }
 
 .flavors__list {
-	flex-direction: wrap;
+	margin: 0 auto;
+	display: flex;
+	gap: 20px;
+	flex-wrap: wrap;
+	padding: 70px 0;
+	align-items: center;
+	margin-left: 150px;
+}
+.flavors__list-item {
+	max-width: 400px;
+}
+
+.contact {
+	padding: 40px 0;
+}
+.contact__list {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+
+}
+.card {
+	background-color: var(--muted-bg);
+	display: flex;
+	padding: 40px;
+	margin-bottom: 40px;
+	max-width: 40%;
+	margin-inline: auto;
+} 
+.contact__card-red {
+	background-color: var(--accent-red);
+}
+.contact__title-red {
+	color: var(--secondary-text);
+	font-size: 32px;
+	align-items: center;
+}
+.red {
+	color: var(--secondary-text);
+	align-items: center;
+}
+.contact__title {
+	color: var(--accent-red);
+	font-size: 32px;
 }
 
 .footer {
