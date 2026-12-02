@@ -15,7 +15,10 @@
 }
 
 * {
-	box-sizing: 
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+
 }
 
 ul,ol {
@@ -36,16 +39,18 @@ button {
 	cursor: pointer;
 }
 h1,h2,h3,h4 {
-	font-family: 'nunito' sans-serif;
+	font-family: 'Nunito', sans-serif;
 }
 
 body {
-	font-family: 'raleway' sans-serif;
+	font-family: 'Raleway', sans-serif;
 	background-color: var(--primary-bg);
 	color: var(--primary-text);
 }
 .container {
 	max-width: 1920px;
+	margin: 0 auto;
+	padding: 0 150px;
 }
 
 .header__title-wrap {
@@ -53,12 +58,10 @@ body {
 	justify-content: space-between;
 	align-items: center;
 }
-
 .header__title {
 	margin-left: 37px;
 	color: var(--accent-orange);
 }
-
 .header__container {
 display: flex;
 justify-content: space-between;
@@ -75,7 +78,6 @@ align-items: center;
 	background-color: var(--secondary-bg);
 	justify-content: space-between;
 }
-
 .hero__words {
 	font-size: 16px;
 	color:var(--accent-orange);
@@ -83,38 +85,42 @@ align-items: center;
 .hero__title {
 	font-size: 48px;
 	color: #FF463A;
-
+	max-width: 275px;
+	margin-bottom: 45px;
+}
+.hero__text {
+	max-width: 530px;
+	margin-bottom: 45px;
+	font-size: 20px;
 }
 .hero__btn {
 	background-color: var(--accent-red);
 	color: var(--primary-bg);
 	padding: 15px 30px;
 	border-radius: 5px;
+	font-size: 20px;
+	font-weight: bold;
 }
 
 .popular {
 	padding: 60px 0;
-	
 }
-
 .popular__container {
 	display: flex;
-	justify-content: space-between;
 	align-items: center;
-
+	gap: 20px;
 }
 .popular__title {
 	font-size: 36px;
 	color: var(--accent-red);
-
 }
 .popular__card {
 	background-color: var(--muted-bg);
 	display: flex;
 	padding: 20px;
 	margin-bottom: 40px;
-	max-width: 50%;
-	margin-inline: auto;
+	flex:1;
+	
 }
 .popular__btn{
 	background-color: var(--primary-bg);
@@ -134,7 +140,6 @@ align-items: center;
 	color: var(--accent-red);
 	margin-top: 60px;
 }
-
 .flavors__list {
 	margin: 0 auto;
 	display: flex;
@@ -151,19 +156,19 @@ align-items: center;
 .contact {
 	padding: 40px 0;
 }
+
 .contact__list {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-
+	gap: 20px;
 }
 .card {
 	background-color: var(--muted-bg);
 	display: flex;
-	padding: 40px;
+	padding: 20px;
 	margin-bottom: 40px;
-	max-width: 40%;
-	margin-inline: auto;
+	flex:1;
 } 
 .contact__card-red {
 	background-color: var(--accent-red);
@@ -210,5 +215,7 @@ margin-right: 150px;
 	align-items: center;
 	
 }
+
+
 
 
