@@ -166,7 +166,7 @@ align-items: center;
 .card {
 	background-color: var(--muted-bg);
 	display: flex;
-	padding: 20px;
+	padding: 20px 10px;
 	margin-bottom: 40px;
 	flex:1;
 } 
